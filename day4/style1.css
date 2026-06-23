@@ -1,0 +1,26 @@
+/* ID selector (#) */
+#one {
+  color: red;
+}
+
+#two {
+  color: aqua;
+}
+
+/* class selector */
+
+.ai {
+  color: red;
+}
+
+.ml {
+  color: hotpink;
+}
+
+.cse {
+  color: indianred;
+}
+
+#something {
+  color: green;
+}
